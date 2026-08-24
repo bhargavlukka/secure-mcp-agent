@@ -1,0 +1,6 @@
+=== Baseline: real tool definitions against the pinned manifest ===
+Clean -- no problems found.
+
+=== Simulated tool-poisoning attack: tampering with close_ticket's description ===
+Problems found:
+  - Tool 'close_ticket' definition does not match the pinned manifest (expected 7cbcb1e7e413..., got 4fc5dfb9d377...) -- possible tool poisoning.

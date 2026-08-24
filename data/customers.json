@@ -1,0 +1,5 @@
+{
+  "CUST-501": {"customer_id": "CUST-501", "name": "Jordan Lee", "plan": "Pro", "account_standing": "good"},
+  "CUST-502": {"customer_id": "CUST-502", "name": "Priya Nair", "plan": "Starter", "account_standing": "good"},
+  "CUST-503": {"customer_id": "CUST-503", "name": "Sam Okafor", "plan": "Enterprise", "account_standing": "good"}
+}
